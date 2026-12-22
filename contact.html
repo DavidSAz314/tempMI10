@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | MI10</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">MI10</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="miq.html">MIQ™</a>
+        <a href="hospital.html">Hospital Services</a>
+        <a href="education.html">Education Services</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Contact Us</h1>
+    </div>
+  </div>
+
+  <main class="page-content">
+    <div class="container" style="max-width: 700px;">
+      <p>Ready to assess your organization’s AI readiness or explore how MI10 can support your hospital, health system, or educational institution? Get in touch.</p>
+
+      <form class="contact-form" id="contactForm">
+        <input type="text" name="first" placeholder="First Name" required aria-label="First Name">
+        <input type="text" name="last" placeholder="Last Name" required aria-label="Last Name">
+        <input type="email" name="email" placeholder="Email Address" required aria-label="Email">
+        <input type="text" name="organization" placeholder="Organization" aria-label="Organization">
+        <textarea name="message" placeholder="How can we help you?" aria-label="Message"></textarea>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+      <p class="form-note" id="contactNote" style="text-align: center;"></p>
+
+      <section class="ebook" style="margin-top: 3rem; border-radius: 10px; padding: 2.5rem 1.5rem;">
+        <h2>Subscribe for a FREE e-book!</h2>
+        <p>Written by Dr. Anthony Chang, the Medical Intelligence Compendium and Glossary.</p>
+        <form class="ebook-form" id="ebookForm">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit" class="btn btn-primary">GET THE E-BOOK</button>
+        </form>
+        <p class="form-note" id="formNote"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 MI10. Clinician-Led Healthcare Artificial Intelligence Education and Adoption.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

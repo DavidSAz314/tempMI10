@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIQ Evaluation | MI10</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    .question-block {
+      background: var(--white);
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+    }
+    .question-block h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+    .question-block p { color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem; }
+    .slider-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+    .slider-row input[type="range"] {
+      flex: 1;
+      accent-color: var(--primary);
+    }
+    .score-value {
+      min-width: 2.5rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-align: center;
+    }
+    .summary {
+      background: #eef6f9;
+      padding: 2rem;
+      border-radius: 10px;
+      margin: 2rem 0;
+      text-align: center;
+    }
+    .summary .total-score {
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .stage {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--accent-dark);
+      margin: 0.5rem 0;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="logo.svg" alt="MI10" class="logo-img"></a>
+      <nav class="nav" id="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="miq.html">MIQ™</a>
+        <a href="hospital.html">Hospital Services</a>
+        <a href="education.html">Education Services</a>
+        <a href="events.html">Events</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>MIQ™ Evaluation</h1>
+      <p>What is your MIQ™? Rate each of the 10 areas on a scale of 0–10.</p>
+    </div>
+  </div>
+
+  <main class="page-content">
+    <div class="container">
+      <form id="miqForm">
+        <div class="question-block">
+          <h3>1. Data Management & Diversity</h3>
+          <p>Describe your institution’s data management and diversity? Consider typical data such as demographic all the way to real-time operations, and core systems all the way to master-data-management with integrated external data.</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="1">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>2. Infrastructure</h3>
+          <p>What is the infrastructure like at your institution? Consider things like informatics (clinical, nursing, consumer, etc.) as well as what advanced systems you have such as RPA, organized IoT, generative AI and etc.</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="2">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>3. Data Science & Analytics</h3>
+          <p>What types of data science and analytics are in use? Consider things like historical data all the way to actionable real-time data, and descriptive (hindsight) analytics all the way to cognitive (inferencing) analytics.</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="3">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>4. Cybersecurity</h3>
+          <p>What is the status of cybersecurity within your organization? Consider things like physical security, training, PHI observables, and also things like endpoint protection and defensive AI.</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="4">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>5. AI Team Composition & Dynamics</h3>
+          <p>What is the composition and dynamic of your AI team? Consider the number of data-scientists, AI clinicians and other factors, as well as how the team works – is it siloed or an integrated trans-disciplinary team that works well?</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="5">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>6. Pervasiveness of AI</h3>
+          <p>How pervasive is AI in your organization? Consider things like outcome measures and continuous improvement, and also factor in implementation plans and maintenance.</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="6">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>7. Organizational Commitment to AI</h3>
+          <p>What is your organization’s commitment to AI? Consider things like leadership, departments, and financial support.</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="7">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>8. AI in Strategy</h3>
+          <p>How is AI part of your organization’s strategy? Consider things such as how it is in your planning, and how transformative it is, as well as the number of divisions with AI activities.</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="8">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>9. Interest & Dissemination of AI</h3>
+          <p>What is the interest and dissemination of AI in your organization? Consider if it is just management or if the board is involved, and if communications is siloed or institution wide.</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="9">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <h3>10. Culture & Education around AI</h3>
+          <p>What is your organization’s culture and education around AI like? Consider if there are assessments, regular educational activities, and how far along an adoption tier you’d consider yourself.</p>
+          <div class="slider-row">
+            <input type="range" min="0" max="10" value="0" data-q="10">
+            <span class="score-value">0</span>
+          </div>
+        </div>
+
+        <div class="summary" id="summary">
+          <p>Your score is:</p>
+          <div class="total-score" id="totalScore">0</div>
+          <div class="stage" id="stage">AI Nascent (Stage 1)</div>
+          <p style="margin-top: 1rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+            Are you achieving your AI objectives? With one year of engagement with MI10, the average organization can increase their score by 30 points or more.
+          </p>
+        </div>
+
+        <h2 style="margin-top: 2rem;">Request a Full Evaluation</h2>
+        <p>For a full evaluation, please fill out the contact info below and one of our team members will get in touch. MI10 can show you ways to improve your MIQ and help you on your AI journey!</p>
+
+        <form class="contact-form" id="evalContactForm" style="max-width: 600px; margin-top: 1.5rem;">
+          <input type="text" name="name" placeholder="Full Name" required>
+          <input type="email" name="email" placeholder="Email Address" required>
+          <input type="text" name="organization" placeholder="Organization" required>
+          <input type="text" name="role" placeholder="Role / Title">
+          <textarea name="notes" placeholder="Any additional notes or context"></textarea>
+          <input type="hidden" name="miq_score" id="hiddenScore" value="0">
+          <button type="submit" class="btn btn-primary">Submit for Full Evaluation</button>
+        </form>
+        <p class="form-note" id="evalNote" style="text-align: center; margin-top: 1rem;"></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 MI10. Clinician-Led Healthcare Artificial Intelligence Education and Adoption.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const sliders = document.querySelectorAll('input[type="range"]');
+      const totalScoreEl = document.getElementById('totalScore');
+      const stageEl = document.getElementById('stage');
+      const hiddenScore = document.getElementById('hiddenScore');
+
+      function getStage(score) {
+        if (score <= 20) return 'AI Nascent (Stage 1)';
+        if (score <= 40) return 'AI Aware (Stage 2)';
+        if (score <= 60) return 'AI Ready (Stage 3)';
+        if (score <= 80) return 'AI Focused (Stage 4)';
+        return 'AI Enabled (Stage 5)';
+      }
+
+      function updateScore() {
+        let total = 0;
+        sliders.forEach(slider => {
+          const val = parseInt(slider.value, 10);
+          total += val;
+          slider.nextElementSibling.textContent = val;
+        });
+        totalScoreEl.textContent = total;
+        stageEl.textContent = getStage(total);
+        hiddenScore.value = total;
+      }
+
+      sliders.forEach(slider => {
+        slider.addEventListener('input', updateScore);
+      });
+
+      updateScore();
+
+      const evalForm = document.getElementById('evalContactForm');
+      if (evalForm) {
+        evalForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const note = document.getElementById('evalNote');
+          note.textContent = 'Thank you! Your MIQ score and contact information have been received. A member of the MI10 team will be in touch shortly.';
+          evalForm.reset();
+          // Note: In production, this would submit to a backend or Formspree/Netlify Forms
+          // that emails the results to your team.
+        });
+      }
+    });
+  </script>
+</body>
+</html>
